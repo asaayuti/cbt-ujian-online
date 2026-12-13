@@ -1,8 +1,9 @@
 # UjianAman — Aplikasi Ujian Online dengan Deteksi Kecurangan
 
 Aplikasi web ujian/tryout untuk sekolah: pengawasan saat ujian, penilaian otomatis,
-analisis butir soal, dan laporan yang siap dicetak. Dibangun sebagai studi kasus
-yang benar-benar bisa dicoba, bukan mockup.
+analisis butir soal, dan laporan yang siap dicetak. Dibuat untuk sekolah yang
+menyelenggarakan ujian berbasis komputer tanpa infrastruktur proctoring — fitur
+lengkap dan bisa langsung dicoba lewat demo.
 
 **Demo:** https://asaayuti.github.io/cbt-ujian-online/
 
@@ -65,6 +66,10 @@ Demo ini menyimpan data di browser. Untuk dipakai sekolah:
 2. Catat pelanggaran di sisi server (bukan hanya klien) agar tidak bisa dimanipulasi.
 3. Simpan jawaban secara incremental ke server, bukan hanya di perangkat.
 4. Tambahkan proctoring webcam/AI bila diperlukan — butuh biaya server dan kebijakan privasi.
+
+## Lisensi
+
+[MIT](LICENSE) © 2026 Ahmad Sayuti
 
 ---
 
